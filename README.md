@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I'm a BEng Aerospace Engineering student @University of Bristol.
+Currently working on a paper called "AI-Enhanced Attitude and Orbit Control of a Very Large Geostationary Space Data Center". 
+I'm currently learning and developing my skills on AI applications in Spacecraft Control to further and finalize my project. 
+
 <!--
 **Yarkineser/Yarkineser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
